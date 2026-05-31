@@ -7,6 +7,11 @@
 ingle-price-grid-component-5ce41129d0ff452fec5abbbc)
 > do Frontend Mentor. Nível: **Newbie** · Stack: **HTML5 · CSS3**
 ---
+### Screenshot
+
+![Blog Preview Card Solution](preview.jpg)
+
+---
 ## ■ Demo ao vivo
 **[■ Acesse aqui](https://danilo-guimaraes.github.io/frontend-mentor-single-price-grid/)**
 ---
